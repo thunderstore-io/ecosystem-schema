@@ -51,6 +51,8 @@ thunderstore:
       label: "Quality Of Life"
     ai-generated:
       label: "AI Generated"
+    ai-assisted:
+      label: "AI Assistance"
   sections:
     mods:
       name: "Mods"
