@@ -53,7 +53,12 @@ thunderstore:
       label: "AI Generated"
   sections:
     mods:
-      name: "Mods"
+      name: "Mods (Excluding AI)"
+      excludeCategories:
+        - "modpacks"
+        - "ai-generated"
+    mods-including-ai:
+      name: "Mods (Including AI)"
       excludeCategories:
         - "modpacks"
     modpacks:
