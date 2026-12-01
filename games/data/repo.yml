@@ -52,7 +52,7 @@ thunderstore:
     ai-generated:
       label: "AI Generated"
     ai-assisted:
-      label: "AI Assistance"
+      label: "AI Assisted"
   sections:
     mods:
       name: "Mods"
