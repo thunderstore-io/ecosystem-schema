@@ -73,6 +73,20 @@ thunderstore:
       label: "Misc"
     audio:
       label: "Audio"
+    visual-effects:
+      label: "Visual Effects"
+    quality-of-life:
+      label: "Quality Of Life"
+    slot-symbols:
+      label: "Slot Symbols"
+    power-ups:
+      label: "Power-Ups"
+    rebalance:
+      label: "Rebalance"
+    economy:
+      label: "Economy"
+    enemies:
+      label: "Enemies"
     ai-generated:
       label: "AI Generated"
   sections:
@@ -86,4 +100,5 @@ thunderstore:
         - "modpacks"
   autolistPackageIds:
     - "BepInEx-BepInExPack"
+  discordUrl: "https://discord.gg/Vjrvs5CadW"
   shortDescription: "A retro mini-roguelike inside a slot machine. Steady your blade - and spin!"
