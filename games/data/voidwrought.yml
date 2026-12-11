@@ -1,0 +1,90 @@
+uuid: "f1d9890a-4433-4712-8a02-940fdc7bccb9"
+label: "voidwrought"
+meta:
+  displayName: "Voidwrought"
+  iconUrl: "voidwrought/voidwrought-cover-360x480.webp"
+distributions: []
+r2modman:
+  - gameInstanceType: "game"
+    distributions:
+      - platform: "steam"
+        identifier: "2014550"
+      - platform: "epic-games-store"
+        identifier: "270094e9e9da4cdcadbeef8d59e9e444"
+    steamFolderName: "Voidwrought"
+    dataFolderName: "Voidwrought_Data"
+    exeNames:
+      - "Voidwrought.exe"
+    packageLoader: "bepinex"
+    meta:
+      displayName: "Voidwrought"
+      iconUrl: "voidwrought/voidwrought-cover-360x480.webp"
+    settingsIdentifier: "Voidwrought"
+    internalFolderName: "Voidwrought"
+    packageIndex: "https://thunderstore.io/c/voidwrought/api/v1/package-listing-index/"
+    gameSelectionDisplayMode: "visible"
+    additionalSearchStrings: []
+    installRules:
+      - route: "BepInEx/plugins"
+        isDefaultLocation: true
+        defaultFileExtensions:
+          - ".dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/core"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/patchers"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/monomod"
+        isDefaultLocation: false
+        defaultFileExtensions:
+          - ".mm.dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/config"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "none"
+        subRoutes: []
+    relativeFileExclusions: null
+thunderstore:
+  displayName: "Voidwrought"
+  listed: true
+  meta:
+    icon: "voidwrought/voidwrought-icon-192x192.webp"
+    cover: "voidwrought/voidwrought-cover-360x480.webp"
+    background: "voidwrought/voidwrought-bg-1920x1080.webp"
+    hero: "voidwrought/voidwrought-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  autolistPackageIds:
+    - "BepInEx-BepInExPack"
+  shortDescription: "Voidwrought is a 2D action-platformer set in a hand-drawn world of cosmic horrors. Explore the thawing ruins of the First Civilisation and strike down the gods that dwell there. Grow your powers, uncover ancient artifacts, and expand your shrine amid the wreckage."

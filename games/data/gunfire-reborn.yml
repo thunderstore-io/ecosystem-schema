@@ -1,0 +1,42 @@
+uuid: "21c9c3ca-f742-4897-8488-c1a9dfea04f2"
+label: "gunfire-reborn"
+meta:
+  displayName: "Gunfire Reborn"
+  iconUrl: "gunfire-reborn/gunfire-reborn-cover-360x480.webp"
+distributions:
+  - platform: "steam"
+    identifier: "1217060"
+r2modman: null
+thunderstore:
+  displayName: "Gunfire Reborn"
+  listed: true
+  meta:
+    icon: "gunfire-reborn/gunfire-reborn-icon-192x192.webp"
+    cover: "gunfire-reborn/gunfire-reborn-cover-360x480.webp"
+    background: "gunfire-reborn/gunfire-reborn-bg-1920x1080.webp"
+    hero: "gunfire-reborn/gunfire-reborn-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  shortDescription: "Gunfire Reborn is a level-based adventure game featuring FPS, Roguelite and RPG. Players can control heroes with various abilities to experience diverse Build gameplay, use various weapons to explore procedurally-generated levels. You can play the game alone, or join 4-player coop."

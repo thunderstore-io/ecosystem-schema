@@ -1,0 +1,95 @@
+uuid: "171fe9f1-1cfd-42ce-9a87-f41de0fbc691"
+label: "a-short-hike"
+meta:
+  displayName: "A Short Hike"
+  iconUrl: "a-short-hike/a-short-hike-cover-360x480.webp"
+distributions: []
+r2modman:
+  - gameInstanceType: "game"
+    distributions:
+      - platform: "steam"
+        identifier: "1055540"
+      - platform: "epic-games-store"
+        identifier: "d6407c9e6fd54cb492b8c6635480d792"
+      - platform: "other"
+        identifier: null
+    steamFolderName: "A Short Hike"
+    dataFolderName: "AShortHike_Data"
+    exeNames:
+      - "AShortHike.exe"
+      - "AShortHike.app"
+      - "AShortHike.x86_64"
+      - "AShortHike.x86"
+    packageLoader: "bepinex"
+    meta:
+      displayName: "A Short Hike"
+      iconUrl: "a-short-hike/a-short-hike-cover-360x480.webp"
+    settingsIdentifier: "AShortHike"
+    internalFolderName: "AShortHike"
+    packageIndex: "https://thunderstore.io/c/a-short-hike/api/v1/package-listing-index/"
+    gameSelectionDisplayMode: "visible"
+    additionalSearchStrings:
+      - "ASH"
+    installRules:
+      - route: "BepInEx/plugins"
+        isDefaultLocation: true
+        defaultFileExtensions:
+          - ".dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/core"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/patchers"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/monomod"
+        isDefaultLocation: false
+        defaultFileExtensions:
+          - ".mm.dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/config"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "none"
+        subRoutes: []
+    relativeFileExclusions: null
+thunderstore:
+  displayName: "A Short Hike"
+  listed: true
+  meta:
+    icon: "a-short-hike/a-short-hike-icon-192x192.webp"
+    cover: "a-short-hike/a-short-hike-cover-360x480.webp"
+    background: "a-short-hike/a-short-hike-bg-1920x1080.webp"
+    hero: "a-short-hike/a-short-hike-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  discordUrl: "https://discord.gg/fN6r9w6"
+  shortDescription: "Hike, climb, and soar through the peaceful mountainside landscapes of Hawk Peak Provincial Park as you make your way to the summit."

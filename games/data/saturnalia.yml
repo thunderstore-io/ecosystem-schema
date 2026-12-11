@@ -1,0 +1,93 @@
+uuid: "4127b0e1-39b1-4c4b-9066-15da43b0c84c"
+label: "saturnalia"
+meta:
+  displayName: "Saturnalia"
+  iconUrl: "saturnalia/saturnalia-cover-360x480.webp"
+distributions: []
+r2modman:
+  - gameInstanceType: "game"
+    distributions:
+      - platform: "steam"
+        identifier: "916350"
+      - platform: "epic-games-store"
+        identifier: "Cobia"
+      - platform: "other"
+        identifier: null
+    steamFolderName: "Saturnalia"
+    dataFolderName: "Saturnalia_Data"
+    exeNames:
+      - "Saturnalia.exe"
+      - "Saturnalia.app"
+    packageLoader: "bepinex"
+    meta:
+      displayName: "Saturnalia"
+      iconUrl: "saturnalia/saturnalia-cover-360x480.webp"
+    settingsIdentifier: "Saturnalia"
+    internalFolderName: "Saturnalia"
+    packageIndex: "https://thunderstore.io/c/saturnalia/api/v1/package-listing-index/"
+    gameSelectionDisplayMode: "visible"
+    additionalSearchStrings: []
+    installRules:
+      - route: "BepInEx/plugins"
+        isDefaultLocation: true
+        defaultFileExtensions:
+          - ".dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/core"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/patchers"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/monomod"
+        isDefaultLocation: false
+        defaultFileExtensions:
+          - ".mm.dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/config"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "none"
+        subRoutes: []
+    relativeFileExclusions: null
+thunderstore:
+  displayName: "Saturnalia"
+  listed: true
+  meta:
+    icon: "saturnalia/saturnalia-icon-192x192.webp"
+    cover: "saturnalia/saturnalia-cover-360x480.webp"
+    background: "saturnalia/saturnalia-bg-1920x1080.webp"
+    hero: "saturnalia/saturnalia-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  autolistPackageIds:
+    - "BepInEx-BepInExPack"
+  shortDescription: "A Single-Player Survival Horror Adventure: play as a cast of characters exploring an isolated village haunted by an ancient ritual—but beware, its labyrinthine roads will change each time you lose all your characters."

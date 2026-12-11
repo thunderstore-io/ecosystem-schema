@@ -1,0 +1,42 @@
+uuid: "80b80da5-ecfb-467c-a596-83f4c879d84e"
+label: "reblue"
+meta:
+  displayName: "re:Blue"
+  iconUrl: "reblue/reblue-cover-360x480.webp"
+distributions: []
+r2modman: null
+thunderstore:
+  displayName: "re:Blue"
+  listed: true
+  meta:
+    icon: "reblue/reblue-icon-192x192.webp"
+    cover: "reblue/reblue-cover-360x480.webp"
+    background: "reblue/reblue-bg-1920x1080.webp"
+    hero: "reblue/reblue-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  wikiUrl: "https://wiki.reblue.dev/"
+  discordUrl: "https://discord.gg/92MCyYDpuY"
+  shortDescription: "Recompilation of Blue Dragon"

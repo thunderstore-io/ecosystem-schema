@@ -1,0 +1,42 @@
+uuid: "440e8d33-420f-4854-97c9-b88bed594d22"
+label: "underrail"
+meta:
+  displayName: "UnderRail"
+  iconUrl: "underrail/underrail-cover-360x480.webp"
+distributions:
+  - platform: "steam"
+    identifier: "250520"
+r2modman: null
+thunderstore:
+  displayName: "UnderRail"
+  listed: true
+  meta:
+    icon: "underrail/underrail-icon-192x192.webp"
+    cover: "underrail/underrail-cover-360x480.webp"
+    background: "underrail/underrail-bg-1920x1080.webp"
+    hero: "underrail/underrail-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  shortDescription: "UnderRail is an old-school turn-based isometric role-playing game that features a large open post-apocalyptic world, deep and challenging combat and an intricate storyline."

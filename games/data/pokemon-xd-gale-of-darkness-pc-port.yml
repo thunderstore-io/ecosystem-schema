@@ -1,0 +1,42 @@
+uuid: "73be802f-35e8-4a04-9a9b-ccb2ff8a0439"
+label: "pokemon-xd-gale-of-darkness-pc-port"
+meta:
+  displayName: "Pokémon XD: Gale of Darkness PC Port"
+  iconUrl: "pokemon-xd-gale-of-darkness-pc-port/pokemon-xd-gale-of-darkness-pc-port-cover-360x480.webp"
+distributions: []
+r2modman: null
+thunderstore:
+  displayName: "Pokémon XD: Gale of Darkness PC Port"
+  listed: true
+  meta:
+    icon: "pokemon-xd-gale-of-darkness-pc-port/pokemon-xd-gale-of-darkness-pc-port-icon-192x192.webp"
+    cover: "pokemon-xd-gale-of-darkness-pc-port/pokemon-xd-gale-of-darkness-pc-port-cover-360x480.webp"
+    background: "pokemon-xd-gale-of-darkness-pc-port/pokemon-xd-gale-of-darkness-pc-port-bg-1920x1080.webp"
+    hero: "pokemon-xd-gale-of-darkness-pc-port/pokemon-xd-gale-of-darkness-pc-port-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  wikiUrl: "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port/tree/main/docs/modding"
+  discordUrl: "https://discord.gg/XVbDVXH4Pn"
+  shortDescription: "Native PC Port for Pokemon XD: Gale of Darkness"

@@ -1,0 +1,87 @@
+uuid: "f1698d27-1c1c-40c3-8c06-1b052d8bfd2a"
+label: "trust-your-gut"
+meta:
+  displayName: "Trust Your Gut"
+  iconUrl: "trust-your-gut/trust-your-gut-cover-360x480.webp"
+distributions: []
+r2modman:
+  - gameInstanceType: "game"
+    distributions:
+      - platform: "steam"
+        identifier: "4066520"
+    steamFolderName: "Trust Your Gut"
+    dataFolderName: "Trust Your Gut_Data"
+    exeNames:
+      - "Trust Your Gut.exe"
+    packageLoader: "bepinex"
+    meta:
+      displayName: "Trust Your Gut"
+      iconUrl: "trust-your-gut/trust-your-gut-cover-360x480.webp"
+    settingsIdentifier: "TrustYourGut"
+    internalFolderName: "TrustYourGut"
+    packageIndex: "https://thunderstore.io/c/trust-your-gut/api/v1/package-listing-index/"
+    gameSelectionDisplayMode: "visible"
+    additionalSearchStrings: []
+    installRules:
+      - route: "BepInEx/plugins"
+        isDefaultLocation: true
+        defaultFileExtensions:
+          - ".dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/core"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/patchers"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/monomod"
+        isDefaultLocation: false
+        defaultFileExtensions:
+          - ".mm.dll"
+        trackingMethod: "subdir"
+        subRoutes: []
+      - route: "BepInEx/config"
+        isDefaultLocation: false
+        defaultFileExtensions: []
+        trackingMethod: "none"
+        subRoutes: []
+    relativeFileExclusions: null
+thunderstore:
+  displayName: "Trust Your Gut"
+  listed: true
+  meta:
+    icon: "trust-your-gut/trust-your-gut-icon-192x192.webp"
+    cover: "trust-your-gut/trust-your-gut-cover-360x480.webp"
+    background: "trust-your-gut/trust-your-gut-bg-1920x1080.webp"
+    hero: "trust-your-gut/trust-your-gut-bg-1920x620.webp"
+  categories:
+    mods:
+      label: "Mods"
+    modpacks:
+      label: "Modpacks"
+    tools:
+      label: "Tools"
+    libraries:
+      label: "Libraries"
+    misc:
+      label: "Misc"
+    audio:
+      label: "Audio"
+    ai-generated:
+      label: "AI Generated"
+  sections:
+    mods:
+      name: "Mods"
+      excludeCategories:
+        - "modpacks"
+    modpacks:
+      name: "Modpacks"
+      requireCategories:
+        - "modpacks"
+  discordUrl: "https://discord.gg/Cbr27pTE6m"
+  shortDescription: "A multi-ball roulette roguelite. Spin multiple balls at once and rewrite the wheel: add colors, change the numbers, rebalance payouts and stack multipliers with 100+ mementos and 50 trick balls. You’re live on a twisted TV show, and the puppet Host is grinning. Hit his targets, or the show ends you."
