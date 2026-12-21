@@ -46,8 +46,27 @@ thunderstore:
     tweaks:
       label: "Tweaks"
   sections:
+    Packages:
+      name: "Packages"
+      requireCategories:
+        - "mods"
+        - "libraries"
+        - "tools"
+        - "tweaks"
+        - "assets"
+        - "audio"
+        - "customisation"
+        - "items"
+        - "emotes"
+        - "quests"
+        - "maps"
+        - "languages"
+     excludeCategories:
+        - "ai-generated"
+        - "modpacks"
+        - "bundles"
     mods:
-      name: "Mods"
+      name: "Mods & Libraries"
       requireCategories:
         - "mods"
         - "libraries"
@@ -55,7 +74,7 @@ thunderstore:
         - "ai-generated"
         - "modpacks"
         - "bundles"
-    "content-packs":
+    content-packs:
       name: "Content Packs"
       requireCategories:
         - "assets"
