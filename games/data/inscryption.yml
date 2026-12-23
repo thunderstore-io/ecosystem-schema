@@ -28,36 +28,62 @@ thunderstore:
       label: "Grimora Mod Compatible"
     p03-kcm-addons:
       label: "P03 In Kaycee's Mod Compatible"
+    audio:
+      label: "Audio"
+    boons:
+      label: "Boons"
+    bosses:
+      label: "Bosses/Opponents"
+    card-appearances:
+      label: "Card Appearances"
     cards:
       label: "Cards"
+    challenges:
+      label: "Challenges"
+    costs:
+      label: "Costs"
+    dialogue-events:
+      label: "Dialogue Events"
+    encounters:
+      label: "Encounters"
+    extension-properties:
+      label: "Extension Properties"
+    items:
+      label: "Items"
+    language:
+      label: "Language"
+    localized:
+      label: "Localized"
+    music:
+      label: "Music"
+    nodes:
+      label: "Nodes"
+    pelts:
+      label: "Pelts"
+    regions:
+      label: "Regions"
+    scribes:
+      label: "Scrybes"
     sigils:
       label: "Sigils"
+    slot-modifications:
+      label: "Slot Modifications"
     special-abilities:
       label: "Special Abilities"
+    starter-decks:
+      label: "Starter Decks"
+    stat-icons:
+      label: "Stat Icons"
+    talking-cards:
+      label: "Talking Cards"
+    totem-tops:
+      label: "Totem Tops"
     traits:
       label: "Traits"
     tribes:
       label: "Tribes"
-    pelts:
-      label: "Pelts"
-    costs:
-      label: "Costs"
-    music:
-      label: "Music"
-    items:
-      label: "Items"
-    regions:
-      label: "Regions"
-    encounters:
-      label: "Encounters"
-    scribes:
-      label: "Scrybes"
-    bosses:
-      label: "Bosses"
-    language:
-      label: "Language"
-    audio:
-      label: "Audio"
+    triggers:
+      label: "Triggers"
     libraries:
       label: "Libraries"
     tools:
@@ -70,6 +96,8 @@ thunderstore:
       label: "Modpacks"
     ai-generated:
       label: "AI Generated Content"
+    mod-manager:
+      label: "Mod Manager"
   sections:
     mods:
       name: "Mods"
