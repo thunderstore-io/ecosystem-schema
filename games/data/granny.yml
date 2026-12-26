@@ -2,7 +2,7 @@ uuid: "521b9cb9-5548-4d7a-b8e1-2d2301aa008b"
 label: "granny"
 meta:
   displayName: "Granny"
-  iconUrl: null
+  iconUrl: "granny/granny-cover-360x480.webp"
 distributions: []
 r2modman:
   - gameInstanceType: "game"
@@ -16,7 +16,7 @@ r2modman:
     packageLoader: "bepinex"
     meta:
       displayName: "Granny"
-      iconUrl: null
+      iconUrl: "granny/granny-cover-360x480.webp"
     settingsIdentifier: "Granny"
     internalFolderName: "Granny"
     packageIndex: "https://thunderstore.io/c/granny/api/v1/package-listing-index/"
@@ -53,6 +53,12 @@ r2modman:
     relativeFileExclusions: null
 thunderstore:
   displayName: "Granny"
+  listed: true
+  meta:
+    icon: "granny/granny-icon-192x192.webp"
+    cover: "granny/granny-cover-360x480.webp"
+    background: "granny/granny-bg-1920x1080.webp"
+    hero: "granny/granny-bg-1920x620.webp"
   categories:
     mods:
       label: "Mods"
