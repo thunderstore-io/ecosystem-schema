@@ -87,3 +87,4 @@ thunderstore:
   autolistPackageIds:
     - "BepInEx-BepInExPack"
   shortDescription: "Wish Upon A Llama is a cozy life sim RPG for animal lovers! As Llama Town's rancher, breed and raise adorable furry friends while rekindling a forgotten bond between the community and animals. Get to know the townsfolk, build lasting friendships, and perhaps discover romance. Adventure awaits!"
+  wikiUrl: "https://llamamodding.com/"
