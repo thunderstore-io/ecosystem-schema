@@ -61,7 +61,7 @@ thunderstore:
         - "quests"
         - "maps"
         - "languages"
-     excludeCategories:
+      excludeCategories:
         - "ai-generated"
         - "modpacks"
         - "bundles"
