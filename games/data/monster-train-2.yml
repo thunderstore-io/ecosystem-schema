@@ -56,6 +56,13 @@ thunderstore:
       name: "Mods"
       excludeCategories:
         - "modpacks"
+        - "ai-generated"
+    ai-gen-mods:
+      name: "AI Generated Mods"
+      requireCategories:
+        - "ai-generated"
+      excludeCategories:
+        - "modpacks"
     modpacks:
       name: "Modpacks"
       requireCategories:
