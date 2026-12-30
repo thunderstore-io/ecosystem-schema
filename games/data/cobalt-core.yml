@@ -6,7 +6,7 @@ meta:
 distributions: []
 thunderstore:
   displayName: "Cobalt Core"
-  listed: true
+  listed: false
   meta:
     icon: "cobalt-core/cobalt-core-icon-192x192.webp"
     cover: "cobalt-core/cobalt-core-cover-360x480.webp"
